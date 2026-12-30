@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Serene Srilanka Tours | Luxury Private Tours &amp; Holidays in Sri Lanka</title>
+    <meta
+      name="description"
+      content="Discover Sri Lanka with Serene Srilanka Tours, based in Moragalla. Tailored Sri Lanka holiday packages, private tours, wildlife safaris, cultural round tours, and coastal escapes."
+    />
+    <meta
+      name="keywords"
+      content="Sri Lanka Tours, Sri Lanka Travel Agency, Sri Lanka Holiday Packages, Sri Lanka Private Tours, Sri Lanka Round Tours, Moragalla Sri Lanka Tours, Bentota Tours, Sri Lanka Wildlife Safari"
+    />
+    <meta name="theme-color" content="#080808" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Serene Srilanka Tours | Luxury Private Tours in Sri Lanka" />
+    <meta
+      property="og:description"
+      content="Explore breathtaking destinations, unforgettable adventures, and authentic Sri Lankan experiences with Serene Srilanka Tours, Moragalla."
+    />
+    <meta property="og:image" content="/images/moragalla-hero.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body style="background:#080808;color:#ffffff;margin:0;">
+    <div id="root"></div>
+
+    <script>
+      (function () {
+        var inDist =
+          Boolean(window.__SERENE_IN_DIST__) ||
+          /\/dist(\/index\.html)?$/i.test(window.location.pathname);
+        var assetBase = inDist ? './' : './public/';
+        window.__SERENE_ASSET_BASE__ = assetBase;
+
+        function bootStandalone() {
+          if (window.__SERENE_APP_MOUNTED__ || window.__SERENE_STANDALONE_STARTED__) return;
+          window.__SERENE_STANDALONE_STARTED__ = true;
+          window.__SERENE_STANDALONE_MODE__ = true;
+
+          var iconEl = document.querySelector('link[rel="icon"]');
+          if (iconEl) iconEl.setAttribute('href', assetBase + 'favicon.png');
+
+          var cssLink = document.createElement('link');
+          cssLink.rel = 'stylesheet';
+          cssLink.href = assetBase + 'standalone/serene.css';
+          document.head.appendChild(cssLink);
+
+          var appScript = document.createElement('script');
+          appScript.src = assetBase + 'standalone/serene.js';
+          appScript.defer = true;
+          document.body.appendChild(appScript);
+        }
+
+        window.__SERENE_BOOT_STANDALONE__ = bootStandalone;
+
+        if (window.location.protocol === 'file:') {
+          bootStandalone();
+        } else {
+          setTimeout(function () {
+            if (!window.__SERENE_APP_MOUNTED__) {
+              bootStandalone();
+            }
+          }, 2000);
+        }
+      })();
+    </script>
+
+    <script
+      type="module"
+      src="/src/main.jsx"
+      onerror="window.__SERENE_BOOT_STANDALONE__ && window.__SERENE_BOOT_STANDALONE__()"
+    ></script>
+  </body>
+</html>
